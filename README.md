@@ -13,24 +13,30 @@ This repository contains several RAP (RESTful Application Programming Model) Bus
 
 ## Technical Overview
 The following concepts are covered:
-- Table Entities instead of classic DB tables and Simple Types instead of and data elements and domains.
+- Table Entities instead of classic DB tables and Entity Views.
+- Simple Types instead of Data Elements and Domains.
 - Managed Behavior Implementation: Transactional buffer handled by the RAP framework.
 - BDEF Strict mode: Strict(2) behavior is a prerequisite for Clean Core Readiness, ensuring consistency and robustness.
 - Draft handling: Work in progress is saved in dedicated table entities.
 - Optimistic concurrency control: Exclusive lock happens at the time of saving, checking that the BO wasn't changed by a different user since we last read it. This prevents long-lived locks, thus eliminating one of the classic bottlenecks in SAP transactions.
-- Instance and Global authority control.
+- Instance and global authorization control.
 - CRUD operations.
+- Field control: Validations, managed and early numbering, static feature control.
 - Validations on save and field changes.
-- Managed numbering and
-- ABAP Unit Tests.
+- Nonstandard operations:
+  - Static and instance actions, with flat and deep parameters. Use of Precheck to validate the input before reaching the transactional buffer.
+  - Default Value Functions, to provide default values in the action parameter.
+- UI Side Effects
+- ABAP Unit Tests for all methods.
+- SOLID principles.
 
 
 ## Installation
 
-**Prerequisites:** An SAP BTP trial account, a subscription to SAP BTP, ABAP environment, and an ADT connection to that environment.
+**Prerequisites:** An SAP BTP Trial Account, a subscription to SAP BTP ABAP Environment (Steampunk) and an ADT ABAP Cloud Project connected to that environment.
 
-1. In ADT, create a new ABAP package, for example `ZDGD_BOOKSTORE_001`. **If the target package already exists, stop. Do not import into it.**
-2. Clone `https://github.com/dgarciaduque/zdgd_bookstore_001` with abapGit. When prompted, select the package you just created.
+1. In ADT, create a new ABAP package `ZDGD_BOOKSTORE_001`. **If the package already exists, abort the installation.**
+2. Clone this repository with abapGit. When prompted, select the package you just created.
 3. Activate all imported objects. If mass activation fails, activate the required dependencies individually, then retry mass activation.
 4. Run class `ZDGD_POPULATE_BOOK_MASTER_DATA` to load the sample catalog.
 5. Run class `ZDGD_POPULATE_BOOKSTORE` to load the sample stores and their inventory.
