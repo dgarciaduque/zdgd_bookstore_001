@@ -18,7 +18,11 @@ The following concepts are covered:
 - BDEF Strict mode: Strict(2) behavior is a prerequisite for Clean Core Readiness, ensuring consistency and robustness.
 - Draft handling: Work in progress is saved in dedicated table entities.
 - Optimistic concurrency control: Exclusive lock happens at the time of saving, checking that the BO wasn't changed by a different user since we last read it. This prevents long-lived locks, thus eliminating one of the classic bottlenecks in SAP transactions.
-- Use of 
+- Instance and Global authority control.
+- CRUD operations.
+- Validations on save and field changes.
+- Managed numbering and
+- ABAP Unit Tests.
 
 
 ## Installation
