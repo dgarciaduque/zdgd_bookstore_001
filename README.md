@@ -31,7 +31,7 @@ The following concepts are covered:
 - ABAP Unit Tests for all methods.
 - SOLID principles.
 - ABAP Design Patterns:
-  - Architectural: MVC (obligatory when using RAP).
+  - Architectural: MVC (Obligatory when using RAP).
   - Creational: Factory, Singleton, Multiton (#TODO).
   - Structural: Façade (Dedicated class for BO validation, used in multiple places).
   - Behavioral: Template (#TODO).
