@@ -1,17 +1,19 @@
 # Overview
 
-This repository contains several RAP (RESTful Application Programming Model) Business Objects (BOs) that model, for training and demonstration purposes, the processes and business logic of a bookstore inventory management application. I use this made-up use case to showcase some of RAP's new and standard features, together with best practices. By doing this, I aim to achieve the following goals:
+This repository contains several RAP (RESTful Application Programming Model) Business Objects (BOs) that model, for training and demonstration purposes, the processes and business logic of a bookstore inventory management application. I use this made-up scenario to achieve the following goals:
 1. Help other colleagues interested in learning how to design and implement BOs using RAP's framework, and expose these BOs via Fiori Element OData V4 applications and APIs.
-2. Receive feedback, especially regarding points to improve or new features to try out.
-3. For people that don't know me, they can get an idea of the things I am able to do and how.
+2. Receive feedback, especially regarding points to improve or new features to try out, to help me become better at my job.
+3. Try out some of the standard and advanced RAP features in the BTP ABAP Environment (Steampunk), for training purposes.
 
-## Business objects
+## Business Objects
 
 - **BookMasterData**: Root entity that represents the shared catalog of books that we can have in our bookstore inventory. Here, we define the title, author, language, etc. Only books that exist here can be added to bookstores.
 - **Bookstore**: Root entity containing our bookstores.
-- **Book**: Bookstore's child entity, representing an inventory entry within a bookstore.
+  - **Book**: Bookstore's child entity, representing an inventory entry within a bookstore.
 
-## BO Behavior and technical overview
+## BO Behavior
+
+## Technical Overview
 
 
 
