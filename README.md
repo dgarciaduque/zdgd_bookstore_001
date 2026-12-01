@@ -13,6 +13,7 @@ This repository contains several RAP (RESTful Application Programming Model) Bus
 
 ## Technical Overview
 The following concepts are covered:
+- Table Entities instead of classic DB tables and Simple Types instead of and data elements and domains.
 - Managed Behavior Implementation: Transactional buffer handled by the RAP framework.
 - BDEF Strict mode: Strict(2) behavior is a prerequisite for Clean Core Readiness, ensuring consistency and robustness.
 - Draft handling: Work in progress is saved in dedicated table entities.
