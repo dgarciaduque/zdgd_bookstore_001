@@ -29,6 +29,11 @@ The following concepts are covered:
 - UI Side Effects
 - ABAP Unit Tests for all methods.
 - SOLID principles.
+- ABAP Design Patterns:
+  - Architectural: MVC (obligatory when using RAP).
+  - Creational: Factory, Singleton, Multiton (#TODO).
+  - Structural: Façade (Dedicated class for BO validation, used in multiple places).
+  - Behavioral: Template (#TODO).
 
 
 ## Installation
@@ -41,9 +46,9 @@ The following concepts are covered:
 4. Run class `ZDGD_POPULATE_BOOK_MASTER_DATA` to load the sample catalog.
 5. Run class `ZDGD_POPULATE_BOOKSTORE` to load the sample stores and their inventory.
 6. In ADT, open service binding `ZDGD_BOOKMASTERDATA_UI` and choose **Publish**. Repeat for `ZDGD_BOOKSTORE_UI`.
-7. In each service binding, select the entity set below and choose **Preview**:
+7. In each service binding, select the leading entity and choose **Preview**:
 
-   | Application | Service binding | Entity set |
+   | Application | Service Binding | Leading Entity |
    | --- | --- | --- |
    | Book Master Data | `ZDGD_BOOKMASTERDATA_UI` | `Books` |
-   | Bookstore | `ZDGD_BOOKSTORE_UI` | `Bookstores` |
+   | Bookstore and Inventory Management | `ZDGD_BOOKSTORE_UI` | `Bookstores` |
