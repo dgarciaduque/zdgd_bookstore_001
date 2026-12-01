@@ -4,6 +4,7 @@ This repository contains several RAP (RESTful Application Programming Model) Bus
 1. Help other colleagues interested in learning how to design and implement BOs using RAP's framework, and expose these BOs via Fiori Element OData V4 applications and APIs.
 2. Receive feedback, especially regarding points to improve or new features to try out, to help me become better at my job.
 3. Try out some of the standard and advanced RAP features in the BTP ABAP Environment (Steampunk), for training purposes.
+4. Use GitHub Copilot in combination with my experience as a senior ABAP and RAP developer, to produce more and better, trying out things that I will later use productively at my job.
 
 ## Business Objects
 
