@@ -32,9 +32,13 @@ The following concepts are covered:
 - SOLID principles.
 - ABAP Design Patterns:
   - Architectural: MVC (Obligatory when using RAP).
-  - Creational: Factory, Singleton, Multiton (#TODO).
+  - Creational: Factory, Singleton.
   - Structural: Façade (Dedicated class for BO validation, used in multiple places).
-  - Behavioral: Template (#TODO).
+- Coming soon:
+  - bgPF
+  - RAP Local Events
+  - Collaborative Draft
+  - Expose BOs as APIs, following the OpenAPI standards and publishing them in an API portal.
 
 
 ## Installation
