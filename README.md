@@ -38,6 +38,7 @@ The following concepts are covered:
   - bgPF
   - RAP Local Events
   - Collaborative Draft
+  - AMDP
   - Expose BOs as APIs, following the OpenAPI standards and publishing them in an API portal.
 
 
