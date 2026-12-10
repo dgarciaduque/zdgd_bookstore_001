@@ -40,6 +40,7 @@ The following concepts are covered:
   - Collaborative Draft
   - AMDP
   - Expose BOs as APIs, following the OpenAPI standards and publishing them in an API portal.
+  - Native file upload
 
 
 ## Installation
