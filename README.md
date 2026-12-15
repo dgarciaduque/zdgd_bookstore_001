@@ -35,6 +35,7 @@ The following concepts are covered:
   - Creational: Factory, Singleton.
   - Structural: Façade (Dedicated class for BO validation, used in multiple places).
 - Coming soon:
+  - Access Control
   - bgPF
   - RAP Local Events
   - Collaborative Draft
